@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-active-lang="zh-Hans" data-title-zh-Hans="隐私政策 · ps软件" data-title-zh-Hant="隱私政策 · ps軟體">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>隐私政策 · ps软件</title>
+  <style>
+  :root {
+    --bg: #0f1115;
+    --surface: #171a21;
+    --surface-2: #1e232d;
+    --ink: #eef2f6;
+    --muted: #9aa4b2;
+    --line: #2a3140;
+    --accent: #4c8dff;
+    --accent-hover: #70a5ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans CJK TC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
+  header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+  }
+  h1 { margin: 0 0 6px; font-size: 1.65rem; font-weight: 700; letter-spacing: -0.01em; }
+  .meta { color: var(--muted); font-size: 0.92rem; }
+  .lang-select {
+    background: var(--surface-2);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 26px 24px;
+  }
+  h2 { margin: 1.5em 0 0.55em; font-size: 1.12rem; color: #ffffff; }
+  h2:first-child { margin-top: 0; }
+  p { margin: 0.55em 0; color: #d7dee8; }
+  ul { margin: 0.5em 0 0.8em; padding-left: 1.25em; color: #d7dee8; }
+  li { margin: 0.35em 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { color: var(--accent-hover); text-decoration: underline; }
+  footer {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+  .nav-links { display: flex; gap: 16px; flex-wrap: wrap; }
+  [data-lang] { display: none; }
+  html[data-active-lang="zh-Hans"] [data-lang="zh-Hans"] { display: block; }
+  html[data-active-lang="zh-Hant"] [data-lang="zh-Hant"] { display: block; }
+  html[data-active-lang="zh-Hans"] span[data-lang="zh-Hans"],
+  html[data-active-lang="zh-Hant"] span[data-lang="zh-Hant"] { display: inline; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1><span data-lang="zh-Hans">隐私政策</span><span data-lang="zh-Hant">隱私政策</span></h1>
+        <div class="meta"><span data-lang="zh-Hans">应用：ps软件（dian.qi.koutuxiu） · 版本 4.0.6 · 更新日期：2026-12-25</span><span data-lang="zh-Hant">應用：ps軟體（dian.qi.koutuxiu） · 版本 4.0.6 · 更新日期：2026-12-25</span></div>
+      </div>
+      <select id="langSwitcher" class="lang-select" aria-label="Language">
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+      </select>
+    </header>
+
+    <main class="card">
+      <div data-lang="zh-Hans">
+<h2>1. 概述</h2>
+<p>欢迎使用 <strong>ps软件</strong>（以下简称“本应用”）。本应用是一款本机抠图、证件照换底、智能消除、图片工具箱与多图层 PSD 工作台应用。我们高度重视您的隐私与照片数据安全。</p>
+
+<h2>2. 照片与本机处理</h2>
+<ul>
+  <li>本应用的物体抠图、批量抠图、智能消除、背景更换、图像工作台（PSD）及全部图片工具箱功能均在您的设备本机执行。</li>
+  <li>您的照片和编辑作品<strong>不会上传至任何服务器</strong>，也不会被用于广告或模型训练。</li>
+  <li>作品库数据仅保存在您设备的本地存储空间中，您可随时在应用内删除。</li>
+</ul>
+
+<h2>3. 系统权限说明</h2>
+<ul>
+  <li><strong>相册选择（PhotosPicker）</strong>：仅读取您主动挑选用于编辑的照片，无需读取整个相册。</li>
+  <li><strong>保存至相册（仅添加权限）</strong>：仅在您主动点击保存导出成品时，请求将图片写入系统相册。您可随时在 iOS/iPadOS“系统设置”中管理或撤销权限。</li>
+</ul>
+
+<h2>4. 账号与第三方 SDK</h2>
+<ul>
+  <li>本应用<strong>无需注册或登录账号</strong>即可使用全部功能，不收集您的姓名、手机号或账号密码。</li>
+  <li><strong>友盟统计 SDK（UMCommon）</strong>：本应用集成友盟基础统计与崩溃分析能力，用于排查闪退与改进产品稳定性。该 SDK <strong>仅在您明确点击同意应用内隐私政策后才会初始化</strong>，不会访问或收集您的照片内容。</li>
+</ul>
+
+<h2>5. 应用内购买与订阅</h2>
+<p>本应用通过 Apple App Store（StoreKit 2）提供周/月/年自动续费会员订阅。所有支付、续订、免费试用资格校验与账单记录均由 Apple 直接处理，本应用不会获取或存储您的银行卡或支付凭据。详情请参阅<a href="terms.html">使用条款</a>。</p>
+
+<h2>6. 联系我们</h2>
+<p>如您对本隐私政策有任何疑问或建议，请通过以下邮箱联系我们：<a href="mailto:luojie1029@126.com">luojie1029@126.com</a>。</p>
+</div>
+      <div data-lang="zh-Hant">
+<h2>1. 概述</h2>
+<p>歡迎使用 <strong>ps軟體</strong>（以下簡稱「本應用」）。本應用是一款本機去背、證件照換底、智慧消除、圖片工具箱與多圖層 PSD 工作台應用。我們高度重視您的隱私與照片資料安全。</p>
+
+<h2>2. 照片與本機處理</h2>
+<ul>
+  <li>本應用的物體去背、批次去背、智慧消除、更換背景、圖像工作台（PSD）及全部圖片工具箱功能均在您的裝置本機執行。</li>
+  <li>您的照片與編輯作品<strong>不會上傳至任何伺服器</strong>，也不會被用於廣告或模型訓練。</li>
+  <li>作品庫資料僅儲存在您裝置的本機儲存空間中，您可隨時於應用內刪除。</li>
+</ul>
+
+<h2>3. 系統權限說明</h2>
+<ul>
+  <li><strong>相簿選取（PhotosPicker）</strong>：僅讀取您主動挑選用於編輯的照片，無需讀取整個相簿。</li>
+  <li><strong>儲存至相簿（僅加入權限）</strong>：僅在您主動點擊儲存匯出成品時，請求將圖片寫入系統相簿。您可隨時於 iOS/iPadOS「設定」中管理或撤銷權限。</li>
+</ul>
+
+<h2>4. 帳號與第三方 SDK</h2>
+<ul>
+  <li>本應用<strong>無需註冊或登入帳號</strong>即可使用全部功能，不收集您的姓名、手機號碼或帳號密碼。</li>
+  <li><strong>友盟統計 SDK（UMCommon）</strong>：本應用整合友盟基礎統計與當機分析能力，用於排查閃退並提升產品穩定度。該 SDK <strong>僅在您明確點擊同意應用內隱私政策後才會初始化</strong>，不會存取或收集您的照片內容。</li>
+</ul>
+
+<h2>5. App 內購買與訂閱</h2>
+<p>本應用透過 Apple App Store（StoreKit 2）提供週／月／年自動續費會員訂閱。所有付款、續訂、免費試用資格驗證與帳單紀錄皆由 Apple 直接處理，本應用不會取得或儲存您的信用卡或付款憑證。詳情請參閱<a href="terms.html">使用條款</a>。</p>
+
+<h2>6. 聯絡我們</h2>
+<p>若您對本隱私政策有任何疑問或建議，請透過以下信箱與我們聯絡：<a href="mailto:luojie1029@126.com">luojie1029@126.com</a>。</p>
+</div>
+    </main>
+
+    <footer>
+      <div>
+        <span data-lang="zh-Hans">© 2026 ps软件 · 联系邮箱：<a href="mailto:luojie1029@126.com">luojie1029@126.com</a></span>
+        <span data-lang="zh-Hant">© 2026 ps軟體 · 聯絡信箱：<a href="mailto:luojie1029@126.com">luojie1029@126.com</a></span>
+      </div>
+      <nav class="nav-links">
+        <a href="privacy.html"><span data-lang="zh-Hans">隐私政策</span><span data-lang="zh-Hant">隱私政策</span></a>
+        <a href="support.html"><span data-lang="zh-Hans">技术支持</span><span data-lang="zh-Hant">技術支援</span></a>
+        <a href="terms.html"><span data-lang="zh-Hans">使用条款</span><span data-lang="zh-Hant">使用條款</span></a>
+      </nav>
+    </footer>
+  </div>
+  
+<script>
+(function() {
+  var KEY = "ps_legal_lang";
+  var select = document.getElementById("langSwitcher");
+  function applyLang(lang) {
+    var v = (lang === "zh-Hant") ? "zh-Hant" : "zh-Hans";
+    document.documentElement.setAttribute("data-active-lang", v);
+    document.documentElement.setAttribute("lang", v);
+    if (select && select.value !== v) select.value = v;
+    try { localStorage.setItem(KEY, v); } catch (e) {}
+    var t = document.documentElement.getAttribute("data-title-" + v);
+    if (t) document.title = t;
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  applyLang(saved || "zh-Hans");
+  if (select) {
+    select.addEventListener("change", function() { applyLang(select.value); });
+  }
+})();
+</script>
+
+</body>
+</html>

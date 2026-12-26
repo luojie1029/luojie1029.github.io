@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-active-lang="zh-Hans" data-title-zh-Hans="技术支持 · ps软件" data-title-zh-Hant="技術支援 · ps軟體">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>技术支持 · ps软件</title>
+  <style>
+  :root {
+    --bg: #0f1115;
+    --surface: #171a21;
+    --surface-2: #1e232d;
+    --ink: #eef2f6;
+    --muted: #9aa4b2;
+    --line: #2a3140;
+    --accent: #4c8dff;
+    --accent-hover: #70a5ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans CJK TC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
+  header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+  }
+  h1 { margin: 0 0 6px; font-size: 1.65rem; font-weight: 700; letter-spacing: -0.01em; }
+  .meta { color: var(--muted); font-size: 0.92rem; }
+  .lang-select {
+    background: var(--surface-2);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 26px 24px;
+  }
+  h2 { margin: 1.5em 0 0.55em; font-size: 1.12rem; color: #ffffff; }
+  h2:first-child { margin-top: 0; }
+  p { margin: 0.55em 0; color: #d7dee8; }
+  ul { margin: 0.5em 0 0.8em; padding-left: 1.25em; color: #d7dee8; }
+  li { margin: 0.35em 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { color: var(--accent-hover); text-decoration: underline; }
+  footer {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+  .nav-links { display: flex; gap: 16px; flex-wrap: wrap; }
+  [data-lang] { display: none; }
+  html[data-active-lang="zh-Hans"] [data-lang="zh-Hans"] { display: block; }
+  html[data-active-lang="zh-Hant"] [data-lang="zh-Hant"] { display: block; }
+  html[data-active-lang="zh-Hans"] span[data-lang="zh-Hans"],
+  html[data-active-lang="zh-Hant"] span[data-lang="zh-Hant"] { display: inline; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1><span data-lang="zh-Hans">技术支持</span><span data-lang="zh-Hant">技術支援</span></h1>
+        <div class="meta"><span data-lang="zh-Hans">应用：ps软件（dian.qi.koutuxiu） · 版本 4.0.6 · 更新日期：2026-12-25</span><span data-lang="zh-Hant">應用：ps軟體（dian.qi.koutuxiu） · 版本 4.0.6 · 更新日期：2026-12-25</span></div>
+      </div>
+      <select id="langSwitcher" class="lang-select" aria-label="Language">
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+      </select>
+    </header>
+
+    <main class="card">
+      <div data-lang="zh-Hans">
+<h2>联系我们</h2>
+<p>使用 <strong>ps软件</strong> 过程中遇到任何问题、功能建议或订阅账单咨询，欢迎随时发邮件联系我们：</p>
+<ul>
+  <li>支持邮箱：<a href="mailto:luojie1029@126.com">luojie1029@126.com</a></li>
+  <li>建议在邮件中附上您的设备型号、iOS/iPadOS 版本、应用版本号（当前为 4.0.6）及问题截图，以便我们更快定位。</li>
+</ul>
+
+<h2>常见问题（FAQ）</h2>
+<ul>
+  <li><strong>Q：照片会上传到云端服务器吗？</strong><br />A：不会。物体抠图、批量抠图、智能消除、PSD 图层合成与图片工具箱均在设备本机运行，照片不离开您的设备。</li>
+  <li><strong>Q：透明底导出后边缘出现细边怎么办？</strong><br />A：多为原图边框或裁切残留，可在编辑页使用「橡皮修边」或「裁剪」工具微调后再导出 PNG。</li>
+  <li><strong>Q：如何管理或取消自动续费订阅？</strong><br />A：请前往设备「系统设置 → Apple ID → 订阅」，选择 <strong>ps软件</strong> 即可管理或取消订阅。请在当前周期结束前至少 24 小时关闭自动续费。</li>
+  <li><strong>Q：更换设备或重装后如何恢复会员权益？</strong><br />A：请使用原购买时的 Apple ID 登录设备，打开应用进入订阅页或「我的」页面，点击「恢复购买」即可同步会员状态。</li>
+</ul>
+
+<h2>相关链接</h2>
+<ul>
+  <li><a href="privacy.html">隐私政策</a></li>
+  <li><a href="terms.html">使用条款</a></li>
+  <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 标准最终用户许可协议（EULA）</a></li>
+</ul>
+</div>
+      <div data-lang="zh-Hant">
+<h2>聯絡我們</h2>
+<p>使用 <strong>ps軟體</strong> 過程中遇到任何問題、功能建議或訂閱帳單疑問，歡迎隨時來信聯絡我們：</p>
+<ul>
+  <li>支援信箱：<a href="mailto:luojie1029@126.com">luojie1029@126.com</a></li>
+  <li>建議於信件中附上您的裝置型號、iOS/iPadOS 版本、應用版本號（目前為 4.0.6）及問題截圖，方便我們更快協助排查。</li>
+</ul>
+
+<h2>常見問題（FAQ）</h2>
+<ul>
+  <li><strong>Q：照片會上傳到雲端伺服器嗎？</strong><br />A：不會。物體去背、批次去背、智慧消除、PSD 圖層合成與圖片工具箱均在裝置本機執行，照片不會離開您的裝置。</li>
+  <li><strong>Q：透明底匯出後邊緣出現細邊怎麼辦？</strong><br />A：多半來自原圖邊框或裁切殘留，可在編輯頁使用「橡皮修邊」或「裁切」工具微調後再匯出為 PNG。</li>
+  <li><strong>Q：如何管理或取消自動續費訂閱？</strong><br />A：請前往裝置「設定 → Apple ID → 訂閱項目」，選擇 <strong>ps軟體</strong> 即可管理或取消。請於目前週期結束前至少 24 小時關閉自動續訂。</li>
+  <li><strong>Q：更換裝置或重新安裝後如何恢復會員權益？</strong><br />A：請使用原購買時的 Apple ID 登入裝置，開啟應用進入訂閱頁或「我的」頁面，點擊「恢復購買」即可同步會員狀態。</li>
+</ul>
+
+<h2>相關連結</h2>
+<ul>
+  <li><a href="privacy.html">隱私政策</a></li>
+  <li><a href="terms.html">使用條款</a></li>
+  <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 標準最終使用者授權合約（EULA）</a></li>
+</ul>
+</div>
+    </main>
+
+    <footer>
+      <div>
+        <span data-lang="zh-Hans">© 2026 ps软件 · 联系邮箱：<a href="mailto:luojie1029@126.com">luojie1029@126.com</a></span>
+        <span data-lang="zh-Hant">© 2026 ps軟體 · 聯絡信箱：<a href="mailto:luojie1029@126.com">luojie1029@126.com</a></span>
+      </div>
+      <nav class="nav-links">
+        <a href="privacy.html"><span data-lang="zh-Hans">隐私政策</span><span data-lang="zh-Hant">隱私政策</span></a>
+        <a href="support.html"><span data-lang="zh-Hans">技术支持</span><span data-lang="zh-Hant">技術支援</span></a>
+        <a href="terms.html"><span data-lang="zh-Hans">使用条款</span><span data-lang="zh-Hant">使用條款</span></a>
+      </nav>
+    </footer>
+  </div>
+  
+<script>
+(function() {
+  var KEY = "ps_legal_lang";
+  var select = document.getElementById("langSwitcher");
+  function applyLang(lang) {
+    var v = (lang === "zh-Hant") ? "zh-Hant" : "zh-Hans";
+    document.documentElement.setAttribute("data-active-lang", v);
+    document.documentElement.setAttribute("lang", v);
+    if (select && select.value !== v) select.value = v;
+    try { localStorage.setItem(KEY, v); } catch (e) {}
+    var t = document.documentElement.getAttribute("data-title-" + v);
+    if (t) document.title = t;
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  applyLang(saved || "zh-Hans");
+  if (select) {
+    select.addEventListener("change", function() { applyLang(select.value); });
+  }
+})();
+</script>
+
+</body>
+</html>
