@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hans" data-active-lang="zh-Hans" data-title-zh-Hans="隐私政策 · ps软件" data-title-zh-Hant="隱私政策 · ps軟體">
+<html lang="zh-Hans" data-active-lang="zh-Hans" data-title-zh-Hans="隐私政策 · ps软件" data-title-en-US="Privacy Policy · PS Photo" data-title-en-GB="Privacy Policy · PS Photo" data-title-zh-Hant="隱私政策 · ps軟體">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -75,20 +75,26 @@
   [data-lang] { display: none; }
   html[data-active-lang="zh-Hans"] [data-lang="zh-Hans"] { display: block; }
   html[data-active-lang="zh-Hant"] [data-lang="zh-Hant"] { display: block; }
+  html[data-active-lang="en-US"] [data-lang="en-US"] { display: block; }
+  html[data-active-lang="en-GB"] [data-lang="en-GB"] { display: block; }
   html[data-active-lang="zh-Hans"] span[data-lang="zh-Hans"],
   html[data-active-lang="zh-Hant"] span[data-lang="zh-Hant"] { display: inline; }
+  html[data-active-lang="en-US"] span[data-lang="en-US"],
+  html[data-active-lang="en-GB"] span[data-lang="en-GB"] { display: inline; }
 </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <div>
-        <h1><span data-lang="zh-Hans">隐私政策</span><span data-lang="zh-Hant">隱私政策</span></h1>
-        <div class="meta"><span data-lang="zh-Hans">应用：ps软件（dian.qi.koutuxiu） · 版本 4.0.6 · 更新日期：2026-12-25</span><span data-lang="zh-Hant">應用：ps軟體（dian.qi.koutuxiu） · 版本 4.0.6 · 更新日期：2026-12-25</span></div>
+        <h1><span data-lang="zh-Hans">隐私政策</span><span data-lang="zh-Hant">隱私政策</span><span data-lang="en-US">Privacy Policy</span><span data-lang="en-GB">Privacy Policy</span></h1>
+        <div class="meta"><span data-lang="en-US">PS Photo (dian.qi.koutuxiu) · Version 4.0.6 · Updated: 2026-12-26</span><span data-lang="en-GB">PS Photo (dian.qi.koutuxiu) · Version 4.0.6 · Updated: 2026-12-26</span><span data-lang="zh-Hans">应用：ps软件（dian.qi.koutuxiu） · 版本 4.0.6 · 更新日期：2026-12-25</span><span data-lang="zh-Hant">應用：ps軟體（dian.qi.koutuxiu） · 版本 4.0.6 · 更新日期：2026-12-25</span></div>
       </div>
       <select id="langSwitcher" class="lang-select" aria-label="Language">
         <option value="zh-Hans">简体中文</option>
         <option value="zh-Hant">繁體中文</option>
+        <option value="en-US">English (US)</option>
+        <option value="en-GB">English (UK)</option>
       </select>
     </header>
 
@@ -151,17 +157,66 @@
 <h2>6. 聯絡我們</h2>
 <p>若您對本隱私政策有任何疑問或建議，請透過以下信箱與我們聯絡：<a href="mailto:luojie1029@126.com">luojie1029@126.com</a>。</p>
 </div>
+
+      <div data-lang="en-US">
+<h2>1. Overview</h2>
+<p>Welcome to <strong>PS Photo</strong> (the "App"). The App provides on-device cutout, ID photo backgrounds, smart removal, an image toolbox, and a multi-layer PSD studio. We take your privacy and photo data seriously.</p>
+<h2>2. Photos and on-device processing</h2>
+<ul>
+  <li>Object Cutout, Batch Cutout, Smart Remove, background changes, Image Studio (PSD), and all image toolbox features run on your device.</li>
+  <li>Your photos and edits are <strong>never uploaded to any server</strong> and are not used for ads or model training.</li>
+  <li>Works library data stays in on-device storage and can be deleted in the App anytime.</li>
+</ul>
+<h2>3. System permissions</h2>
+<ul>
+  <li><strong>Photo picker (PhotosPicker)</strong>: reads only photos you choose to edit; full-library access is not required.</li>
+  <li><strong>Add to Photos (add-only)</strong>: requests write access only when you save an export. You can manage or revoke this in iOS/iPadOS Settings.</li>
+</ul>
+<h2>4. Accounts and third-party SDKs</h2>
+<ul>
+  <li>The App <strong>does not require registration or sign-in</strong> and does not collect your name, phone number, or account password.</li>
+  <li><strong>Umeng Analytics (UMCommon)</strong>: used for basic crash/usage diagnostics. It <strong>initializes only after you agree to the in-app privacy policy</strong> and does not access or collect photo content.</li>
+</ul>
+<h2>5. In-app purchases and subscriptions</h2>
+<p>Weekly, monthly, and yearly auto-renewable memberships are offered through the Apple App Store (StoreKit 2). Apple handles payment, renewal, trial eligibility, and billing records. The App does not receive or store your card details. See the <a href="terms.html">Terms of Use</a>.</p>
+<h2>6. Contact</h2>
+<p>Questions about this policy: <a href="mailto:luojie1029@126.com">luojie1029@126.com</a>.</p>
+</div>
+      <div data-lang="en-GB">
+<h2>1. Overview</h2>
+<p>Welcome to <strong>PS Photo</strong> (the "App"). The App provides on-device cutout, ID photo backgrounds, smart removal, an image toolbox, and a multi-layer PSD studio. We take your privacy and photo data seriously.</p>
+<h2>2. Photos and on-device processing</h2>
+<ul>
+  <li>Object Cutout, Batch Cutout, Smart Remove, background changes, Image Studio (PSD), and all image toolbox features run on your device.</li>
+  <li>Your photos and edits are <strong>never uploaded to any server</strong> and are not used for ads or model training.</li>
+  <li>Works library data stays in on-device storage and can be deleted in the App anytime.</li>
+</ul>
+<h2>3. System permissions</h2>
+<ul>
+  <li><strong>Photo picker (PhotosPicker)</strong>: reads only photos you choose to edit; full-library access is not required.</li>
+  <li><strong>Add to Photos (add-only)</strong>: requests write access only when you save an export. You can manage or revoke this in iOS/iPadOS Settings.</li>
+</ul>
+<h2>4. Accounts and third-party SDKs</h2>
+<ul>
+  <li>The App <strong>does not require registration or sign-in</strong> and does not collect your name, phone number, or account password.</li>
+  <li><strong>Umeng Analytics (UMCommon)</strong>: used for basic crash/usage diagnostics. It <strong>initializes only after you agree to the in-app privacy policy</strong> and does not access or collect photo content.</li>
+</ul>
+<h2>5. In-app purchases and subscriptions</h2>
+<p>Weekly, monthly, and yearly auto-renewable memberships are offered through the Apple App Store (StoreKit 2). Apple handles payment, renewal, trial eligibility, and billing records. The App does not receive or store your card details. See the <a href="terms.html">Terms of Use</a>.</p>
+<h2>6. Contact</h2>
+<p>Questions about this policy: <a href="mailto:luojie1029@126.com">luojie1029@126.com</a>.</p>
+</div>
     </main>
 
     <footer>
       <div>
-        <span data-lang="zh-Hans">© 2026 ps软件 · 联系邮箱：<a href="mailto:luojie1029@126.com">luojie1029@126.com</a></span>
+        <span data-lang="en-US">© 2026 PS Photo · Email: <a href="mailto:luojie1029@126.com">luojie1029@126.com</a></span><span data-lang="en-GB">© 2026 PS Photo · Email: <a href="mailto:luojie1029@126.com">luojie1029@126.com</a></span><span data-lang="zh-Hans">© 2026 ps软件 · 联系邮箱：<a href="mailto:luojie1029@126.com">luojie1029@126.com</a></span>
         <span data-lang="zh-Hant">© 2026 ps軟體 · 聯絡信箱：<a href="mailto:luojie1029@126.com">luojie1029@126.com</a></span>
       </div>
       <nav class="nav-links">
-        <a href="privacy.html"><span data-lang="zh-Hans">隐私政策</span><span data-lang="zh-Hant">隱私政策</span></a>
-        <a href="support.html"><span data-lang="zh-Hans">技术支持</span><span data-lang="zh-Hant">技術支援</span></a>
-        <a href="terms.html"><span data-lang="zh-Hans">使用条款</span><span data-lang="zh-Hant">使用條款</span></a>
+        <a href="privacy.html"><span data-lang="zh-Hans">隐私政策</span><span data-lang="zh-Hant">隱私政策</span><span data-lang="en-US">Privacy Policy</span><span data-lang="en-GB">Privacy Policy</span></a>
+        <a href="support.html"><span data-lang="zh-Hans">技术支持</span><span data-lang="zh-Hant">技術支援</span><span data-lang="en-US">Support</span><span data-lang="en-GB">Support</span></a>
+        <a href="terms.html"><span data-lang="zh-Hans">使用条款</span><span data-lang="zh-Hant">使用條款</span><span data-lang="en-US">Terms of Use</span><span data-lang="en-GB">Terms of Use</span></a>
       </nav>
     </footer>
   </div>
@@ -171,7 +226,8 @@
   var KEY = "ps_legal_lang";
   var select = document.getElementById("langSwitcher");
   function applyLang(lang) {
-    var v = (lang === "zh-Hant") ? "zh-Hant" : "zh-Hans";
+    var allowed = {"zh-Hans":1,"zh-Hant":1,"en-US":1,"en-GB":1};
+    var v = allowed[lang] ? lang : "zh-Hans";
     document.documentElement.setAttribute("data-active-lang", v);
     document.documentElement.setAttribute("lang", v);
     if (select && select.value !== v) select.value = v;
