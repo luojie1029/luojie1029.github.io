@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>水印相机-时间地点和工作水印,打卡记录</title>
+<link rel="icon" href="../assets/favicon.svg"/>
+<style>
+:root { color-scheme: light dark; --bg:#f3efe6; --card:#fffaf3; --text:#1d2a24; --muted:#5c6f66; --line:#d7e0d8; --accent:#1f6b52; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#14201b; --card:#1c2b24; --text:#f4efe6; --muted:#b7c6bd; --line:#2c4438; --accent:#8fd0b4; }
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+main{max-width:840px;margin:0 auto;padding:40px 20px 56px}
+h1{font-size:28px;margin:0 0 6px}
+p{color:var(--muted)} a{color:var(--accent)}
+.meta{font-size:13px;color:var(--muted);margin:0}
+.app-hero{display:flex;gap:18px;align-items:center;margin-bottom:28px}
+.app-icon{width:96px;height:96px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--card);flex:0 0 auto}
+.app-icon img{width:100%;height:100%;display:block;object-fit:cover}
+.shot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.shot-grid img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:var(--card)}
+.app-desc{margin:28px 0 0;font-size:16px;color:var(--muted);white-space:pre-wrap}
+.app-footer{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);text-align:center}
+.app-footer h2{font-size:16px;margin:0 0 8px}
+.app-footer p{margin:4px 0}
+.footer-links{margin-top:18px !important;font-size:14px}
+.footer-links a{text-decoration:none}
+.footer-links a:hover{text-decoration:underline}
+.footer-links .sep{color:var(--muted);margin:0 10px}
+@media (max-width:640px){
+  .shot-grid{grid-template-columns:1fr;max-width:280px;margin:0 auto}
+}
+.app-store-link{color:inherit;text-decoration:none;cursor:pointer;display:block}
+h1 .app-store-link{display:inline}
+.back{display:inline-block;margin-bottom:22px;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../">返回首页</a>
+<div class="app-hero">
+  <a class="app-icon app-store-link" href="https://apps.apple.com/cn/app/%E6%B0%B4%E5%8D%B0%E7%9B%B8%E6%9C%BA-%E6%97%B6%E9%97%B4%E5%9C%B0%E7%82%B9%E5%92%8C%E5%B7%A5%E4%BD%9C%E6%B0%B4%E5%8D%B0-%E6%89%93%E5%8D%A1%E8%AE%B0%E5%BD%95/id6800975915?uo=4" target="_blank" rel="noopener" aria-label="水印相机-时间地点和工作水印,打卡记录 App Store">
+    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/6d/bb/aa6dbbf2-cee4-85a9-0ab6-5e7045983b60/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="水印相机-时间地点和工作水印,打卡记录 图标" referrerpolicy="no-referrer"/>
+  </a>
+  <div class="app-hero__body">
+    <h1><a class="app-store-link" href="https://apps.apple.com/cn/app/%E6%B0%B4%E5%8D%B0%E7%9B%B8%E6%9C%BA-%E6%97%B6%E9%97%B4%E5%9C%B0%E7%82%B9%E5%92%8C%E5%B7%A5%E4%BD%9C%E6%B0%B4%E5%8D%B0-%E6%89%93%E5%8D%A1%E8%AE%B0%E5%BD%95/id6800975915?uo=4" target="_blank" rel="noopener">水印相机-时间地点和工作水印,打卡记录</a></h1>
+    <p class="meta">时间地点水印相机打卡拍照 · 版本 2.0 · 更新于 2026-11-15</p>
+  </div>
+</div>
+
+<div class="shot-grid">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/fb/cf/ecfbcf03-8cd4-12d8-ff1a-7f83b11e255c/01-camera-1242x2688.png/320x480bb.jpg" alt="水印相机-时间地点和工作水印,打卡记录 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/96/87/2a968749-7aba-e976-4ba1-4ab3f0f630a8/02-tools-1242x2688.png/320x480bb.jpg" alt="水印相机-时间地点和工作水印,打卡记录 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/59/8a/ca598ad2-4358-f6a5-b183-fd0481241de4/03-report-1242x2688.png/320x480bb.jpg" alt="水印相机-时间地点和工作水印,打卡记录 截图" loading="lazy" referrerpolicy="no-referrer"/>
+</div>
+
+<p class="app-desc">这是一款面向现场工作的水印打卡相机。拍照时自动叠加时间、地点与项目信息，本地优先、无需注册登录；没有网络也能打卡，有网时校时与天气更完整。
+
+【核心能力】
+• 水印打卡拍照：多种场景模板，时间固定显示；地点等信息由手机自动获取；可拖动水印位置，自定义显示字段、样式与项目文案。
+• 离线也能用：无网可拍照保存；联网后自动或补做时间校准，并在相册/校时中心查看校时状态。
+• 本地相册归档：打卡照片保存在应用内相册，不强制写入系统相册。
+• 今日打卡与现场汇报：一键生成当日汇报图，支持图片或锁定 PDF 分享。
+• 出勤总览：日历与统计，方便查看打卡情况并导出 PDF 日报。
+• 校时中心：批量处理未校时照片，查看存疑或异常记录。
+• 拼图出图：多张打卡图按序生成成片，便于汇报留存。
+• 导出备份：导出本机照片清单、日志、轨迹等备份（不含原图文件）。
+• 现场工具：巡检清单、轨迹地图、指南针、分贝仪、水平仪等。
+• 更多：打卡对比、水印预设、工作日志、设置与数据管理。
+
+【适合谁用】
+工地与工程巡检、物业外勤、门店巡店、项目现场记录、需要「拍一张带时间地点水印」的日常打卡场景。
+
+【隐私与权限】
+• 无需登录，不做云同步；照片与日志默认只存在本机。
+• 相机、定位、麦克风均在进入对应功能时按需申请。
+• 天气、校时如需联网，仅用于展示或标记状态，不上传照片内容。
+
+【重要说明】
+水印中的时间、地点、天气、分贝等信息来自手机系统、传感器或联网查询，仅供现场工作记录参考，不构成防伪鉴定、司法鉴定或专业计量证明。锁定 PDF 与验真短码用于降低二次编辑与误用风险，不能保证绝对不可绕过。
+
+隐私政策：https://yinji-privacy-policy.surge.sh
+技术支持：https://yinji-tech-support.surge.sh</p>
+
+<footer class="app-footer">
+  <h2>联系我们</h2>
+  <p>如有问题、反馈或需要帮助，请联系：</p>
+  <p><a href="mailto:luojie1029@126.com">luojie1029@126.com</a></p>
+  <p class="footer-links"><a href="https://yinji-privacy-policy.surge.sh">隐私</a><span class="sep">·</span><a href="https://yinji-tech-support.surge.sh">支持</a></p>
+</footer>
+
+</main>
+</body>
+</html>
